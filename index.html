@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baloncesto Arcangel - Estadisticas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Encabezado / Navegación -->
+    <header class="header">
+        <div class="container">
+            <div class="logo" style="display: flex; align-items: center; gap: 0.75rem;">
+                <img src="assets/logo.jpg" alt="Logo" style="height: 40px; border-radius: 8px;">
+                <span>Baloncesto Arcangel</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Navegación Móvil -->
+    <nav class="nav" id="nav">
+        <div class="nav-links">
+            <a href="#" data-view="dashboard" class="nav-link active">
+                <span class="nav-icon">🏠</span>
+                <span>Inicio</span>
+            </a>
+            <a href="#" data-view="teams" class="nav-link">
+                <span class="nav-icon">🏀</span>
+                <span>Equipos</span>
+            </a>
+            <a href="#" data-view="players" class="nav-link">
+                <span class="nav-icon">👤</span>
+                <span>Jugadores</span>
+            </a>
+            <a href="#" data-view="games" class="nav-link">
+                <span class="nav-icon">📅</span>
+                <span>Partidos</span>
+            </a>
+            <a href="#" data-view="stats" class="nav-link">
+                <span class="nav-icon">📊</span>
+                <span>Estadísticas</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="main" id="viewContainer">
+        <!-- Las vistas se renderizarán aquí dinámicamente -->
+    </main>
+
+    <!-- Botón de Acción Flotante -->
+    <button class="fab" id="fab" title="Acción rápida">+</button>
+
+    <!-- Contenedor Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/teams.js"></script>
+    <script src="js/players.js"></script>
+    <script src="js/games.js"></script>
+    <script src="js/live.js"></script>
+    <script src="js/stats.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/sample-data.js"></script>
+</body>
+
+</html>

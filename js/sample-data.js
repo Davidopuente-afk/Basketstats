@@ -2,35 +2,35 @@
 // Generador de Datos de Prueba
 // ========================================
 
-function ImportarDatos() {
+function loadSampleData() {
     if (!confirm('¿Cargar datos de prueba? Esto sobrescribirá los datos actuales.')) {
         return;
     }
 
     // Limpiar datos existentes
-    localStorage.removeItem('basketballStats_teams');
-    localStorage.removeItem('basketballStats_players');
-    localStorage.removeItem('basketballStats_games');
+    localStorage.removeItem('teams');
+    localStorage.removeItem('players');
+    localStorage.removeItem('games');
 
     // Crear equipos
     const teams = [
         {
             id: 'team1',
-            nombre: 'Cadete A Arcángel',
+            nombre: 'Celtics',
             categoria: 'Cadete',
-            color: '#ff0000ff'
+            color: '#00660eff'
         },
         {
             id: 'team2',
-            nombre: 'Pozuelo',
+            nombre: 'Warriors',
             categoria: 'Senior',
             color: '#2300c0ff'
         },
         {
             id: 'team3',
-            nombre: 'Junior A Arcángel',
+            nombre: 'Nuggets',
             categoria: 'Junior',
-            color: '#ff0000ff'
+            color: '#00065eff'
         }
     ];
 
@@ -334,9 +334,9 @@ function ImportarDatos() {
     ];
 
     // Guardar en localStorage
-    localStorage.setItem('basketballStats_teams', JSON.stringify(teams));
-    localStorage.setItem('basketballStats_players', JSON.stringify(players));
-    localStorage.setItem('basketballStats_games', JSON.stringify(games));
+    localStorage.setItem('teams', JSON.stringify(teams));
+    localStorage.setItem('players', JSON.stringify(players));
+    localStorage.setItem('games', JSON.stringify(games));
 
     alert('✅ Datos de prueba cargados exitosamente!\n\n📊 Datos creados:\n• 3 equipos\n• 10 jugadores\n• 7 partidos (5 finalizados, 2 programados)\n\n¡Recarga la página para verlos!');
 
